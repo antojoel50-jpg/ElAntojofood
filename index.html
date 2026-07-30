@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>El Antojo Food</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+}
+
+/* ---------------- HEADER ---------------- */
+
+header{
+background:#000;
+padding:20px 8%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 15px rgba(255,0,0,.2);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:80px;
+}
+
+.logo h1{
+color:#ff2d2d;
+font-size:40px;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero{
+
+height:85vh;
+
+background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h2{
+font-size:60px;
+color:#ff2d2d;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:900px;
+line-height:1.7;
+}
+
+.boton{
+
+display:inline-block;
+
+margin-top:35px;
+
+background:#ff2d2d;
+
+padding:18px 40px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+color:white;
+
+font-size:20px;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+.boton:hover{
+
+background:white;
+
+color:#ff2d2d;
+
+}
+
+/* ---------------- FRASE ---------------- */
+
+.frase{
+
+padding:80px 10%;
+
+text-align:center;
+
+background:#111;
+
+}
+
+.frase h2{
+
+font-size:45px;
+
+color:#ff2d2d;
+
+margin-bottom:20px;
+
+}
+
+.frase p{
+
+font-size:28px;
+
+font-style:italic;
+
+}
+
+/* ---------------- MENU ---------------- */
+
+.menu{
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+.menu h2{
+
+font-size:45px;
+
+margin-bottom:40px;
+
+color:#ff2d2d;
+
+}
+
+.menu img{
+
+width:100%;
+
+max-width:800px;
+
+border-radius:20px;
+
+box-shadow:0 0 30px rgba(255,0,0,.5);
+
+transition:.5s;
+
+}
+
+.menu img:hover{
+
+transform:scale(1.03);
+
+}
+
+/* ---------------- CONTACTO ---------------- */
+
+.contacto{
+
+background:#111;
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+.contacto h2{
+
+font-size:45px;
+
+color:#ff2d2d;
+
+margin-bottom:40px;
+
+}
+
+.redes{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+}
+
+.redes a{
+
+text-decoration:none;
+
+background:#ff2d2d;
+
+padding:18px 35px;
+
+border-radius:50px;
+
+color:white;
+
+font-size:22px;
+
+transition:.4s;
+
+}
+
+.redes a:hover{
+
+background:white;
+
+color:#ff2d2d;
+
+transform:translateY(-8px);
+
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+
+background:#000;
+
+padding:30px;
+
+text-align:center;
+
+color:#999;
+
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:768px){
+
+.logo{
+
+flex-direction:column;
+
+}
+
+.logo h1{
+
+font-size:30px;
+
+}
+
+.hero h2{
+
+font-size:40px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.frase p{
+
+font-size:22px;
+
+}
+
+.redes{
+
+flex-direction:column;
+
+}
+
+.redes a{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="logo.png" alt="Logo">
+
+<h1>El Antojo Food</h1>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h2>HECHO CON PASIÓN</h2>
+
+<p>
+
+Disfrutá las mejores pizzas, empanadas y comidas elaboradas con ingredientes frescos y el sabor que nos caracteriza.
+
+</p>
+
+<a href="#menu" class="boton">Ver Menú 🍕</a>
+
+</div>
+
+</section>
+
+<section class="frase">
+
+<h2>Nuestra Pasión</h2>
+
+<p>
+
+"Cada receta nace con dedicación, cada plato se prepara con amor y cada cliente se convierte en parte de nuestra familia."
+
+</p>
+
+<h2 style="margin-top:30px;">EL ANTOJO FOOD</h2>
+
+</section>
+
+<section class="menu" id="menu">
+
+<h2>🍕 Nuestro Menú</h2>
+
+<img src="menu.png" alt="Menú">
+
+</section>
+
+<section class="contacto">
+
+<h2>📞 Contactanos</h2>
+
+<div class="redes">
+
+<a href="https://wa.me/542617247226" target="_blank">
+📱 WhatsApp
+</a>
+
+<a href="https://www.instagram.com/el_antojo_food?igsh=MTg5b28wenFxN2V0dQ==" target="_blank">
+📷 Instagram
+</a>
+
+<a href="https://www.facebook.com/share/1JRjHTMrvw/" target="_blank">
+📘 Facebook
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3 style="color:#ff2d2d;">❤️ El Antojo Food</h3>
+
+<p>Hecho con pasión.</p>
+
+</footer>
+
+</body>
+
+</html>
